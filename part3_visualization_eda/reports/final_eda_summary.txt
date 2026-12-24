@@ -1,0 +1,57 @@
+
+TRENDPULSE - PART 3
+VISUALIZATION AND EXPLORATORY DATA ANALYSIS REPORT
+
+1. DATASET OVERVIEW
+
+Total videos: 46230
+Countries analyzed: 3
+Countries: GB, IN, US
+
+2. COUNTRY PERFORMANCE
+
+Country with highest average views: GB
+Average views: 1580015.49
+
+3. CATEGORY PERFORMANCE
+
+Top category ID: 10
+Average views: 3187732.88
+
+4. TOP TRENDING VIDEO
+
+Title: Lena Ortiz - Monsoon (Live)
+Country: GB
+Views: 360,760,164
+Likes: 27,537,822
+
+5. CORRELATION ANALYSIS
+
+Variable most strongly correlated with views:
+likes
+
+Correlation value:
+0.921
+
+6. ENGAGEMENT ANALYSIS
+
+Country with highest average engagement:
+GB
+
+7. FINAL CONCLUSION
+
+The analysis shows differences in video performance across
+countries and categories.
+
+Category 10 has the highest
+average views.
+
+The top trending video belongs to country GB.
+
+Engagement variables show strong positive relationships
+with video views.
+
+Plotly and Seaborn visualizations were created to explore
+the dataset.
+
+This project uses synthetic data for educational purposes.
